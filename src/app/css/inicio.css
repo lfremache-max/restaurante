@@ -1,0 +1,160 @@
+/* GENERAL */
+html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #e6d7c7;
+    height: 100%;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #3C2F2F;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 60px;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.bean {
+    width: 22px;
+}
+
+.logo-text {
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+.social-dots span {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #cbb8a0;
+    border-radius: 50%;
+    margin-left: 7px;
+}
+
+/* HERO */
+.hero {
+    width: 100%;
+    height: 100vh;             /* pantalla completa */
+    background: #4B3A33;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0;                /* quitar padding */
+    margin: 0;                 /* asegurar que no genere separación */
+    box-sizing: border-box;    /* para que padding no afecte el tamaño */
+}
+
+.hero-left {
+    position: relative;        /* para que los granos se posicionen respecto a la taza */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;              /* ocupa todo el alto de .hero */
+}
+
+.coffee-cup {
+    width: 600px;
+    border-radius: 50%;
+    z-index: 1;                /* asegurar que los granos queden encima */
+}
+
+.grain {
+    position: absolute;
+    width: 140px;
+    height: auto;
+    z-index: 2;
+    opacity: 0.9;
+}
+
+/* ejemplo de posiciones para los granos, ajusta según tu gusto */
+.g1 { top: 9%; left: -20px; transform: rotate(-20deg); }
+.g2 { top: 10%; right: -630px; transform: rotate(35deg); }
+.g4 { bottom:10%; right: -95px; transform: rotate(-30deg); }
+.g5 { top: 50%; left: -90px; transform: rotate(15deg); }
+.g6 { bottom: 60%; right: -30px; transform: rotate(-10deg); }
+
+.hero-right {
+    max-width: 450px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;   /* centra verticalmente */
+    height: 100%;
+}
+
+.hero-right h1 {
+    font-size: 100px;
+    font-weight: 700;
+    margin: 0 0 10px 0;       /* elimina margen superior */
+    line-height: 1;
+}
+
+.hero-right h1 span {
+    color: #d0a064;
+    font-style: italic;
+    font-weight: 600;
+}
+
+.hero-right p {
+    color: #e4d4c5;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 20px 0;        /* elimina margen superior */
+}
+
+.hero-right h3 {
+    color: #d0a064;
+    margin: 0 0 10px 0;        /* elimina margen superior */
+}
+
+/* SIZES */
+.sizes {
+    display: flex;
+    gap: 18px;
+    margin-top: 0;             /* elimina margen superior */
+}
+
+.size {
+    background: #c7b29d;
+    padding: 8px 22px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    color: #3d2f2b;
+    font-weight: 500;
+    transition: .3s ease;
+}
+
+.size:hover {
+    background: #e7d6c0;
+}

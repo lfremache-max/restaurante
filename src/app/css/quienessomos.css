@@ -1,0 +1,186 @@
+/* ========================= */
+/*     ESTILOS GENERALES     */
+/* ========================= */
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #3a2512, #5a371b, #8a5123);
+    background-size: 400% 400%;
+    animation: bgMove 16s ease-in-out infinite;
+    color: white;
+    padding-top: 120px;
+}
+
+@keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.navbar {
+    background: rgba(20, 14, 10, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 18px 60px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center; /* centra todo el contenido de la barra */
+
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: 60px; /* separa el logo del menú */
+}
+
+nav {
+    display: flex;
+    justify-content: center; /* centra los enlaces */
+    flex-grow: 1;            /* ocupa el espacio disponible */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #ffe9cd;           /* COLOR ORIGINAL */
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ffffff;           /* COLOR HOVER ORIGINAL */
+    text-shadow: 0 0 12px rgba(255,214,170,0.9);
+}
+
+
+/* ========================= */
+/*     CONTACTO PREMIUM      */
+/* ========================= */
+
+.contact-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.info-section, .form-section {
+    flex: 1;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+    border: 1px solid rgba(255,255,255,0.15);
+}
+
+.info-section h2,
+.form-section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #ffe6c2;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+/* DESCRIPCIÓN DE NEGOCIO */
+.desc {
+    line-height: 1.7em;
+    font-size: 15px;
+    color: #ffedd8;
+}
+
+/* BLOQUES DE INFORMACIÓN */
+.info-blocks {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.info-item {
+    background: rgba(255,255,255,0.12);
+    padding: 18px;
+    border-radius: 14px;
+    text-shadow: 0 1px 5px rgba(0,0,0,0.4);
+    transition: 0.3s;
+}
+
+.info-item:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,0.18);
+}
+
+.info-item h3 {
+    margin: 0 0 5px 0;
+    color: #ffddb0;
+    font-size: 17px;
+}
+
+/* FORMULARIO PREMIUM */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 13px 18px;
+    border-radius: 14px;
+    border: 2px solid rgba(255,255,255,0.2);
+    background: rgba(255, 255, 255, 0.733);
+    color: white;
+    outline: none;
+    transition: 0.35s;
+    font-size: 14px;
+}
+
+.contact-form textarea {
+    height: 130px;
+    resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ffd8a3;
+    box-shadow: 0 0 15px rgba(255,214,170,0.6);
+    background: rgba(255,255,255,0.28);
+}
+
+.contact-form button {
+    padding: 14px;
+    border-radius: 35px;
+    border: none;
+    background: linear-gradient(135deg, #6a3d18, #8a5329, #b87a44);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 16px;
+    background-size: 200% 200%;
+    transition: 0.4s;
+}
+
+.contact-form button:hover {
+    background-position: 100% 0;
+    transform: translateY(-3px);
+    box-shadow: 0 0 12px #ffddb0;
+}
